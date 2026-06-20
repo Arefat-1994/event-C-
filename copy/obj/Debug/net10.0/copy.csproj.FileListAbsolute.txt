@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\EDP\copy\copy\bin\Debug\net10.0\copy.exe
+C:\Users\User\Desktop\EDP\copy\copy\bin\Debug\net10.0\copy.deps.json
+C:\Users\User\Desktop\EDP\copy\copy\bin\Debug\net10.0\copy.runtimeconfig.json
+C:\Users\User\Desktop\EDP\copy\copy\bin\Debug\net10.0\copy.dll
+C:\Users\User\Desktop\EDP\copy\copy\bin\Debug\net10.0\copy.pdb
+C:\Users\User\Desktop\EDP\copy\copy\obj\Debug\net10.0\copy.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\EDP\copy\copy\obj\Debug\net10.0\copy.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\EDP\copy\copy\obj\Debug\net10.0\copy.AssemblyInfo.cs
+C:\Users\User\Desktop\EDP\copy\copy\obj\Debug\net10.0\copy.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\EDP\copy\copy\obj\Debug\net10.0\copy.dll
+C:\Users\User\Desktop\EDP\copy\copy\obj\Debug\net10.0\refint\copy.dll
+C:\Users\User\Desktop\EDP\copy\copy\obj\Debug\net10.0\copy.pdb
+C:\Users\User\Desktop\EDP\copy\copy\obj\Debug\net10.0\copy.genruntimeconfig.cache
+C:\Users\User\Desktop\EDP\copy\copy\obj\Debug\net10.0\ref\copy.dll
